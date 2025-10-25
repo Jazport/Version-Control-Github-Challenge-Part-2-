@@ -1,0 +1,12 @@
+1. Explain what the terminal is in your own words
+The terminal is an operating system that is text based. It allows users to be able to interact with the computers system by typing commands. 
+
+2. What is the major difference between Git and GitHub?
+Git is a distributed version control system that tracks changes in code locally, while GitHub is a web-based platform that hosts Git repositories and allows collaboration and sharing online.
+
+3.  What are the steps to fork a GitHub repository?
+	1. Choose a repository.
+	2. In the top-right corner of the page, click Fork.
+	3. Choose the owner/destination.
+	4. Change the repository name if needed. 
+	5. Press create fork.
